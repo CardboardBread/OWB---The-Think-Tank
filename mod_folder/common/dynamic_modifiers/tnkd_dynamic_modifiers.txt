@@ -28,3 +28,7 @@ tnk_broken_mojave_dynamic_modifier = {
 	resistance_activity = tnk_broken_mojave_resistance_activity_var
 	compliance_gain = tnk_broken_mojave_compliance_gain_var
 }
+tnk_research_debuff_dynamic_modifier = {
+	icon = GFX_idea_generic_research
+	research_speed_factor = tnk_research_debuff_var
+}

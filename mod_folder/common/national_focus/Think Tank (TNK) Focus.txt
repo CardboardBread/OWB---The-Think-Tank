@@ -4504,7 +4504,8 @@ focus_tree = {
 		}
 		relative_position_id = tnk_personality_restoration
 		completion_reward = {
-			add_research_slot = -1
+			set_temp_variable = { tnk_research_debuff_var_change = -0.10 }
+			update_tnk_research_debuff_var = yes
 			if = {
 				limit = {
 					has_idea = tnkd_quirky_science
@@ -4553,7 +4554,8 @@ focus_tree = {
 		}
 		relative_position_id = tnkd_balanced_science
 		completion_reward = {
-			add_research_slot = -1
+			set_temp_variable = { tnk_research_debuff_var_change = -0.10 }
+			update_tnk_research_debuff_var = yes
 			add_tech_bonus = {
 				ahead_reduction = 1
 				uses = 2
@@ -4716,7 +4718,8 @@ focus_tree = {
 			focus = tnkd_balanced_science
 		}
 		completion_reward = {
-			add_research_slot = -1
+			set_temp_variable = { tnk_research_debuff_var_change = -0.10 }
+			update_tnk_research_debuff_var = yes
 			add_ideas = tnkd_exotic_research
 			set_technology = { vehicles_tech_level_tribal = 1 }
 			set_technology = { vehicles_tech_level_settler = 1 }
@@ -5024,7 +5027,8 @@ focus_tree = {
 			focus = tnkd_tech_ascendance
 		}
 		completion_reward = {
-			add_research_slot = -1
+			set_temp_variable = { tnk_research_debuff_var_change = -0.10 }
+			update_tnk_research_debuff_var = yes
 			country_event = nf_tnk.44
 		}
 	}
@@ -5038,7 +5042,8 @@ focus_tree = {
 			focus = tnkd_advanced_robots
 		}
 		completion_reward = {
-			add_research_slot = -1
+			set_temp_variable = { tnk_research_debuff_var_change = -0.10 }
+			update_tnk_research_debuff_var = yes
 			custom_effect_tooltip = tnkd_robotic_supremacy_tt
 			add_to_variable = { tnk_ingenuity_attack_buff_var = 0.1 }
 			add_to_variable = { tnk_ingenuity_defence_buff_var = 0.05 }
