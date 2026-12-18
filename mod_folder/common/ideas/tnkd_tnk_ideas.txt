@@ -97,7 +97,7 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
-				weekly_manpower = -60
+				weekly_manpower = -30
 				research_speed_factor = 0.06
 				stability_factor = -0.06
 			}
@@ -108,7 +108,7 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
-				weekly_manpower = -80
+				weekly_manpower = -40
 				research_speed_factor = 0.10
 				stability_factor = -0.1
 			}
@@ -119,7 +119,7 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
-				weekly_manpower = -120
+				weekly_manpower = -60
 				research_speed_factor = 0.16
 				stability_factor = -0.16
 			}
@@ -130,7 +130,7 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
-				weekly_manpower = -140
+				weekly_manpower = -70
 				research_speed_factor = 0.24
 				stability_factor = -0.24
 			}
