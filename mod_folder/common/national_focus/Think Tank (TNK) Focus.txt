@@ -1194,7 +1194,7 @@ focus_tree = {
 			set_technology = { robot_pacification_bot_tech = 1 }
 			swap_ideas = {
 				remove_idea = tnk_lobotomite_conscription
-				add_idea = tnk_roboscorpion_conscription
+				add_idea = tnk_roboscorpion_national_spirit
 			}
 		}
 	}
@@ -3975,6 +3975,7 @@ focus_tree = {
 		completion_reward = {
 			swap_ideas = {
 				remove_idea = tnk_lobotomite_conscription
+				remove_idea = tnk_roboscorpion_national_spirit
 				add_idea = tnkd_aggressive_abductions_idea
 			}
 		}
@@ -4278,6 +4279,7 @@ focus_tree = {
 		completion_reward = {
 			swap_ideas = {
 				remove_idea = tnk_lobotomite_conscription
+				remove_idea = tnk_roboscorpion_national_spirit
 				add_idea = tnkd_do_no_harm_idea
 			}
 		}
