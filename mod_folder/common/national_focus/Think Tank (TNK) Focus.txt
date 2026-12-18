@@ -921,6 +921,9 @@ focus_tree = {
 			set_temp_variable = { science_change = 20000 }
 			tnk_change_science = yes
 			add_ideas = tnk_sink_central_intelligence
+			custom_effect_tooltip = available_business
+			show_ideas_tooltip = tnkd_sink_research_consortium
+			custom_effect_tooltip = spacer_tt
 		}
 	}
 
@@ -1300,6 +1303,9 @@ focus_tree = {
 				uses = 2
 				category = industry
 			}
+			custom_effect_tooltip = available_business
+			show_ideas_tooltip = tnkd_hexcrete_alloy_works
+			custom_effect_tooltip = spacer_tt
 			552 = {
 				damage_building = {
 					type = infrastructure
@@ -1516,6 +1522,9 @@ focus_tree = {
 		completion_reward = {
 			set_temp_variable = { science_change = 20000 }
 			tnk_change_science = yes
+			custom_effect_tooltip = available_business
+			show_ideas_tooltip = tnkd_dalas_breathalyzer_network
+			custom_effect_tooltip = spacer_tt
 			every_owned_state = {
 				limit = {
 					OR = {

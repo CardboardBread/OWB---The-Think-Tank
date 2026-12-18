@@ -1,4 +1,11 @@
 ﻿l_english:
+ tnkd_sink_research_consortium:0 "Sink Research Consortium"
+ tnkd_sink_research_consortium_desc:0 "The Think Tank's restored laboratories turn the Sink's scientific infrastructure into a commercial research enterprise."
+ tnkd_hexcrete_alloy_works:0 "Hexcrete Alloy Works"
+ tnkd_hexcrete_alloy_works_desc:0 "Klein's experimental Hexcrete program becomes a productive construction and repair division."
+ tnkd_dalas_breathalyzer_network:0 "Dala's Breathalyzer Network"
+ tnkd_dalas_breathalyzer_network_desc:0 "Dala's monitoring hotline is expanded into a wasteland-wide surveillance and signals intelligence service."
+
  tnkd_humility:0 "Humility"
  tnkd_humility_desc:0 "We ask others for help, what have we become..."
 
