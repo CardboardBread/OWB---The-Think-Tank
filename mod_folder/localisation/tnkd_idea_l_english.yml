@@ -136,6 +136,15 @@
  tnkd_perfect_sync_idea:0 "Perfect Synchronization"
  tnkd_perfect_sync_idea_desc:0 "We have one mind, now we shall have one nation... one body."
 
+ tnkd_distributed_command_idea:0 "Distributed Command"
+ tnkd_distributed_command_idea_desc:0 "The Think Tank does not entrust the field to one voice. Specialized command nodes coordinate plans across the entire front."
+
+ tnkd_veteran_collective_idea:0 "Veteran Collective"
+ tnkd_veteran_collective_idea_desc:0 "Experienced survivors train the next generation, preserving hard-won knowledge and preparing elite units for deployment."
+
+ tnkd_simulated_warfare_idea:0 "Simulated Warfare"
+ tnkd_simulated_warfare_idea_desc:0 "Endless tactical simulations accelerate training and instill in every unit the discipline of a tested veteran."
+
  tnkd_minor_category:0 "Cleaning the Lab"
  tnkd_minor_category_desc:0 "\n\n\n\n\n\n\n£decision_cat_picture_big_mt \n\n\n\n\n\n\n\n\n\n\n\nGreat things are done by a series of small things brought together."
 
