@@ -363,6 +363,15 @@ focus_tree = {
 				uses = 3
 				category = air_tech_category
 			}
+			set_technology = {
+				high_fighter_unlock_tech = 1
+				high_fighter_tech = 1
+			}
+			add_equipment_to_stockpile = {
+				type = combat_robot_equipment_1
+				amount = 100
+				producer = TNK
+			}
 		}
 	}
 
@@ -395,6 +404,15 @@ focus_tree = {
 				amount = 6
 				state = 389
 			}
+			set_technology = {
+				plasma_unlock_tech = 1
+				plasma_weaponry_1 = 1
+			}
+			add_equipment_to_stockpile = {
+				type = plasma_equipment_1
+				amount = 200
+				producer = TNK
+			}
 		}
 	}
 
@@ -420,6 +438,27 @@ focus_tree = {
 		completion_reward = {
 			set_temp_variable = { science_change = -50000 }
 			tnk_change_science = yes
+			set_technology = {
+				plasma_unlock_tech = 1
+				plasma_weaponry_1 = 1
+				plasma_weaponry_2 = 1
+				robot_sentry_bot_equipment_tech_1 = 1
+				robot_sentry_bot_equipment_tech_2 = 1
+				high_fighter_unlock_tech = 1
+				high_fighter_tech = 1
+				high_cas_tech = 1
+				spotter_plane_equipment_tech_3 = 1
+			}
+			add_equipment_to_stockpile = {
+				type = plasma_equipment_2
+				amount = 300
+				producer = TNK
+			}
+			add_equipment_to_stockpile = {
+				type = combat_robot_equipment_3
+				amount = 150
+				producer = TNK
+			}
 			country_event = nf_tnk.91
 		}
 	}
@@ -4949,6 +4988,10 @@ focus_tree = {
 				uses = 3
 				category = air_tech_category
 			}
+			set_technology = {
+				high_fighter_unlock_tech = 1
+				spotter_plane_equipment_tech_3 = 1
+			}
 		}
 	}
 	focus = {
@@ -4975,6 +5018,15 @@ focus_tree = {
 			# `has_country_flag = archimedes_ii` and uses the moj_archimedes_ii_cooldown
 			# idea independently of tag, so setting the flag here is enough.
 			set_country_flag = archimedes_ii
+			set_technology = {
+				plasma_unlock_tech = 1
+				plasma_weaponry_1 = 1
+			}
+			add_equipment_to_stockpile = {
+				type = plasma_equipment_1
+				amount = 150
+				producer = TNK
+			}
 		}
 	}
 	focus = {
@@ -4995,6 +5047,16 @@ focus_tree = {
 			country_event = nf_tnk.26
 			remove_ideas = {
 				tnkd_charging_laser
+			}
+			set_technology = {
+				plasma_weaponry_2 = 1
+				high_fighter_tech = 1
+				high_cas_tech = 1
+			}
+			add_equipment_to_stockpile = {
+				type = plasma_equipment_2
+				amount = 200
+				producer = TNK
 			}
 		}
 	}
@@ -5019,6 +5081,27 @@ focus_tree = {
 				uses = 2
 				ahead_reduction = 8
 				category = electronics
+			}
+			set_technology = {
+				plasma_unlock_tech = 1
+				plasma_weaponry_1 = 1
+				plasma_weaponry_2 = 1
+				robot_sentry_bot_equipment_tech_1 = 1
+				robot_sentry_bot_equipment_tech_2 = 1
+				high_fighter_unlock_tech = 1
+				high_fighter_tech = 1
+				high_cas_tech = 1
+				spotter_plane_equipment_tech_3 = 1
+			}
+			add_equipment_to_stockpile = {
+				type = plasma_equipment_2
+				amount = 250
+				producer = TNK
+			}
+			add_equipment_to_stockpile = {
+				type = combat_robot_equipment_3
+				amount = 100
+				producer = TNK
 			}
 		}
 	}
