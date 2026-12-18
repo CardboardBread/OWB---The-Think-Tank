@@ -7,7 +7,7 @@ ideas = {
 			removal_cost = -1
 			level = 6
 			allowed = {
-				always = no
+				original_tag = TNK
 			}
 			modifier = {
 				compliance_gain = 0.07
@@ -15,6 +15,64 @@ ideas = {
 				army_org_factor = 0.2
 				planning_speed = -0.25
 				max_planning = 0.25
+			}
+			default = no
+			cancel_if_invalid = no
+		}
+		tnkd_distributed_command_idea = {
+			picture = tnk_rule_of_six
+			cost = 150
+			removal_cost = -1
+			level = 5
+			allowed = {
+				original_tag = TNK
+			}
+			modifier = {
+				max_command_power = 15
+				command_power_gain_mult = 0.15
+				planning_speed = 0.15
+				max_planning = 0.15
+				army_leader_start_level = 1
+				army_leader_start_planning_level = 1
+			}
+			default = no
+			cancel_if_invalid = no
+		}
+		tnkd_veteran_collective_idea = {
+			picture = tnk_rule_of_six
+			cost = 150
+			removal_cost = -1
+			level = 4
+			allowed = {
+				original_tag = TNK
+			}
+			modifier = {
+				special_forces_min = 10
+				special_forces_cap = 0.02
+				max_command_power = 10
+				army_leader_start_level = 2
+				army_leader_start_attack_level = 1
+				army_leader_start_defense_level = 1
+				military_leader_cost_factor = -0.15
+			}
+			default = no
+			cancel_if_invalid = no
+		}
+		tnkd_simulated_warfare_idea = {
+			picture = tnk_rule_of_six
+			cost = 150
+			removal_cost = -1
+			level = 3
+			allowed = {
+				original_tag = TNK
+			}
+			modifier = {
+				experience_gain_army_factor = 0.2
+				training_time_army_factor = -0.2
+				army_morale_factor = 0.1
+				army_org_factor = 0.1
+				army_leader_start_level = 1
+				army_leader_start_logistics_level = 1
 			}
 			default = no
 			cancel_if_invalid = no
