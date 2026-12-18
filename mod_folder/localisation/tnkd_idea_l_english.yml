@@ -230,3 +230,17 @@
  
  tnkd_crisis:0 "§RMonsters of the Mojave§!"
  tnkd_crisis_desc:0 "An unbridled pursuit of power and knowledge by immortal insane scientists... what has Elijah done?!?\n\n§GWhen AI controlled [TNK.GetNameDef] is a mid to late game crisis.§!"
+
+ tnkd_mobius_robotics:0 "Mobius Automation Division"
+ tnkd_mobius_robotics_desc:0 "Reactivated Think Tank automation lines convert Mobius's theories into combat and support robots for the Mojave."
+ tnkd_klein_naval_engineering:0 "Klein Naval Engineering"
+ tnkd_klein_naval_engineering_desc:0 "Klein applies the Think Tank's obsessive analysis to shipyards, doctrine, and naval restoration."
+ tnkd_blind_diode_aeronautics:0 "Blind Diode Aeronautics"
+ tnkd_blind_diode_aeronautics_desc:0 "Blind Diode Jefferson directs a cloud of experimental schematics toward fighters and close-air-support craft."
+
+ tnkd_mobius_robot_manufacturer:0 "Mobius Robotics"
+ tnkd_mobius_robot_manufacturer_desc:0 "Improves combat and support robot reliability, attack, and production efficiency."
+ tnkd_klein_naval_manufacturer:0 "Klein Naval Systems"
+ tnkd_klein_naval_manufacturer_desc:0 "Improves naval range and armor while reducing ship production cost."
+ tnkd_blind_diode_aircraft_manufacturer:0 "Blind Diode Aircraft"
+ tnkd_blind_diode_aircraft_manufacturer_desc:0 "Improves fighter and close-air-support agility, speed, range, and production efficiency."

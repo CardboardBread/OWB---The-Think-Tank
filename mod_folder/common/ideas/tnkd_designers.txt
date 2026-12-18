@@ -1,0 +1,65 @@
+ideas = {
+	vehicle_restoration_advisor = {
+		designer = yes
+
+		tnkd_mobius_robotics = {
+			picture = tnk_roboscorpion
+			allowed = {
+				original_tag = TNK
+			}
+			research_bonus = {
+				robotics_tech_category = 0.10
+				tank_tech_category = 0.05
+			}
+			traits = {
+				tnkd_mobius_robot_manufacturer
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+
+	navy_restoration_advisor = {
+		designer = yes
+
+		tnkd_klein_naval_engineering = {
+			picture = tnk_lobotomite
+			allowed = {
+				original_tag = TNK
+			}
+			research_bonus = {
+				naval_tech_category = 0.15
+			}
+			traits = {
+				tnkd_klein_naval_manufacturer
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+
+	aircraft_restoration_advisor = {
+		designer = yes
+
+		tnkd_blind_diode_aeronautics = {
+			picture = tnk_science_idea
+			allowed = {
+				original_tag = TNK
+			}
+			research_bonus = {
+				air_equipment_tech_category = 0.15
+			}
+			traits = {
+				tnkd_blind_diode_aircraft_manufacturer
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+}
