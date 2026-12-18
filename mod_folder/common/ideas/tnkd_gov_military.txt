@@ -1,4 +1,80 @@
 ideas = {
+	army_training_laws = {
+		law = yes
+		tnkd_lobotomite_horde_law = {
+			picture = training_bruised
+			cost = 100
+			removal_cost = -1
+			level = 5
+			allowed = {
+				original_tag = TNK
+			}
+			ai_will_do = {
+				factor = 1
+			}
+			modifier = {
+				recruitable_population_factor = 0.15
+				army_org_factor = -0.1
+				training_time_factor = -0.15
+			}
+			cancel_if_invalid = no
+		}
+		tnkd_wasteland_drills_law = {
+			picture = training_holodisk
+			cost = 100
+			removal_cost = -1
+			level = 4
+			allowed = {
+				original_tag = TNK
+			}
+			ai_will_do = {
+				factor = 1
+			}
+			modifier = {
+				recruitable_population_factor = 0.05
+				army_org_factor = 0.025
+				training_time_factor = -0.05
+			}
+			cancel_if_invalid = no
+		}
+		tnkd_veteran_cadres_law = {
+			picture = training_soldier
+			cost = 100
+			removal_cost = -1
+			level = 3
+			allowed = {
+				original_tag = TNK
+			}
+			ai_will_do = {
+				factor = 1
+			}
+			modifier = {
+				recruitable_population_factor = -0.05
+				army_org_factor = 0.05
+				training_time_factor = 0.05
+			}
+			cancel_if_invalid = no
+		}
+		tnkd_elite_conditioning_law = {
+			picture = training_army_commander
+			cost = 100
+			removal_cost = -1
+			level = 2
+			allowed = {
+				original_tag = TNK
+			}
+			ai_will_do = {
+				factor = 1
+			}
+			modifier = {
+				recruitable_population_factor = -0.15
+				army_org_factor = 0.1
+				army_attack_factor = 0.05
+				training_time_factor = 0.15
+			}
+			cancel_if_invalid = no
+		}
+	}
     officer_training_laws = {
 		law = yes
         tnkd_perfect_sync_idea = {

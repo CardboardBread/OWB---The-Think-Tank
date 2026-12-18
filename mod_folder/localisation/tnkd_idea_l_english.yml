@@ -1,4 +1,13 @@
 ﻿l_english:
+ tnkd_lobotomite_horde_law:0 "Lobotomite Assembly Line"
+ tnkd_lobotomite_horde_law_desc:0 "Why waste lab hours on individual instruction? One button, one shouted command, and a production line of perfectly compliant recruits. Their formation is more of a suggestion, but the numbers look excellent on a chart."
+ tnkd_wasteland_drills_law:0 "Field-Tested Survival Protocol"
+ tnkd_wasteland_drills_law_desc:0 "Recruit training lacked realistic danger, so we removed the safety protocols—and most of the safety equipment. The survivors learn quickly, and their field notes are surprisingly useful."
+ tnkd_veteran_cadres_law:0 "Veteran Peer Review"
+ tnkd_veteran_cadres_law_desc:0 "Battle-tested soldiers assess each recruit, then submit to assessment themselves. The review process is slow and rejects many candidates, but its graduates understand coordination and can usually follow a plan."
+ tnkd_elite_conditioning_law:0 "Precision Conditioning Program"
+ tnkd_elite_conditioning_law_desc:0 "A limited number of subjects undergo simulations, neurological conditioning, and controlled combat trials. The results are disciplined, effective soldiers—though replacing each one is an expensive and lengthy experiment."
+
  tnkd_humility:0 "Humility"
  tnkd_humility_desc:0 "We ask others for help, what have we become..."
 
