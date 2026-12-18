@@ -1,5 +1,19 @@
 ideas = {
     country = {
+		tnk_old_world_blues = {
+			picture = animated_tnk_mojave_drive_in
+			allowed = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				custom_modifier_tooltip = tnk_old_world_blues_tt
+				caps_expense_modifier = -0.95
+				exodus_national_appeal = -1
+				hidden_modifier = { pacification_system_enabled = 1 }
+				exodus_occupier_appeal = -1
+			}
+		}
 		tnkd_humility = {
 			picture = generic_surrender
 			allowed = {
