@@ -53,6 +53,8 @@
 
  tnk_brain_drain_dynamic_modifier:0 "Brain Drain"
  tnk_brain_drain_dynamic_modifier_desc:0 "We are quantum physics professors teaching cavemen how to make fire."
+ tnk_research_debuff_dynamic_modifier:0 "Overextended Research"
+ tnk_research_debuff_dynamic_modifier_desc:0 "Our experiments have spread our scientific resources beyond what we can effectively coordinate."
  
  tnkd_unity_idea:0 "Perfect Synchronization"
  tnkd_unity_idea_desc:0 "We have one mind, now we shall have one nation... one body."
@@ -206,6 +208,7 @@
  tnk_decohesion_stability_var_tt:0 "Modifies §HStability§! for §Y$tnk_decohesion_dynamic_modifier$§! by [?tnk_decohesion_stability_var_change|+%] (Current: [?tnk_decohesion_stability_var|+%])"
  tnk_decohesion_org_var_tt:0 "Modifies §HDivision Organization§! for §Y$tnk_decohesion_dynamic_modifier$§! by [?tnk_decohesion_org_var_change|+%] (Current: [?tnk_decohesion_org_var|+%])"
  tnk_brain_drain_var_tt:0 "Modifies §Y$tnk_brain_drain_dynamic_modifier$§! by [?tnk_brain_drain_var_change|+%] (Current: [?tnk_brain_drain_var|+%])"
+ tnk_research_debuff_var_tt:0 "Modifies §HResearch Speed§! for §Y$tnk_research_debuff_dynamic_modifier$§! by [?tnk_research_debuff_var_change|+%] (Current: [?tnk_research_debuff_var|+%])"
 
  # Generic "adds dynamic modifier with these starting values" tooltip header (CLAUDE.md pattern).
  # Used together with per-stat *_stat_tt lines emitted via `set_temp_variable = { ... tooltip = X }`.
