@@ -7,6 +7,12 @@
  tnkd_veteran_cadres_law_desc:0 "Battle-tested soldiers assess each recruit, then submit to assessment themselves. The review process is slow and rejects many candidates, but its graduates understand coordination and can usually follow a plan."
  tnkd_elite_conditioning_law:0 "Precision Conditioning Program"
  tnkd_elite_conditioning_law_desc:0 "A limited number of subjects undergo simulations, neurological conditioning, and controlled combat trials. The results are disciplined, effective soldiers—though replacing each one is an expensive and lengthy experiment."
+ tnkd_sink_research_consortium:0 "Sink Research Consortium"
+ tnkd_sink_research_consortium_desc:0 "The Think Tank's restored laboratories turn the Sink's scientific infrastructure into a commercial research enterprise."
+ tnkd_hexcrete_alloy_works:0 "Hexcrete Alloy Works"
+ tnkd_hexcrete_alloy_works_desc:0 "Klein's experimental Hexcrete program becomes a productive construction and repair division."
+ tnkd_dalas_breathalyzer_network:0 "Dala's Breathalyzer Network"
+ tnkd_dalas_breathalyzer_network_desc:0 "Dala's monitoring hotline is expanded into a wasteland-wide surveillance and signals intelligence service."
 
  tnkd_humility:0 "Humility"
  tnkd_humility_desc:0 "We ask others for help, what have we become..."
@@ -55,6 +61,8 @@
 
  tnk_brain_drain_dynamic_modifier:0 "Brain Drain"
  tnk_brain_drain_dynamic_modifier_desc:0 "We are quantum physics professors teaching cavemen how to make fire."
+ tnk_research_debuff_dynamic_modifier:0 "Overextended Research"
+ tnk_research_debuff_dynamic_modifier_desc:0 "Our experiments have spread our scientific resources beyond what we can effectively coordinate."
  
  tnkd_unity_idea:0 "Perfect Synchronization"
  tnkd_unity_idea_desc:0 "We have one mind, now we shall have one nation... one body."
@@ -208,6 +216,7 @@
  tnk_decohesion_stability_var_tt:0 "Modifies §HStability§! for §Y$tnk_decohesion_dynamic_modifier$§! by [?tnk_decohesion_stability_var_change|+%] (Current: [?tnk_decohesion_stability_var|+%])"
  tnk_decohesion_org_var_tt:0 "Modifies §HDivision Organization§! for §Y$tnk_decohesion_dynamic_modifier$§! by [?tnk_decohesion_org_var_change|+%] (Current: [?tnk_decohesion_org_var|+%])"
  tnk_brain_drain_var_tt:0 "Modifies §Y$tnk_brain_drain_dynamic_modifier$§! by [?tnk_brain_drain_var_change|+%] (Current: [?tnk_brain_drain_var|+%])"
+ tnk_research_debuff_var_tt:0 "Modifies §HResearch Speed§! for §Y$tnk_research_debuff_dynamic_modifier$§! by [?tnk_research_debuff_var_change|+%] (Current: [?tnk_research_debuff_var|+%])"
 
  # Generic "adds dynamic modifier with these starting values" tooltip header (CLAUDE.md pattern).
  # Used together with per-stat *_stat_tt lines emitted via `set_temp_variable = { ... tooltip = X }`.
@@ -239,3 +248,17 @@
  
  tnkd_crisis:0 "§RMonsters of the Mojave§!"
  tnkd_crisis_desc:0 "An unbridled pursuit of power and knowledge by immortal insane scientists... what has Elijah done?!?\n\n§GWhen AI controlled [TNK.GetNameDef] is a mid to late game crisis.§!"
+
+ tnkd_mobius_robotics:0 "Mobius Automation Division"
+ tnkd_mobius_robotics_desc:0 "Reactivated Think Tank automation lines convert Mobius's theories into combat and support robots for the Mojave."
+ tnkd_klein_naval_engineering:0 "Klein Naval Engineering"
+ tnkd_klein_naval_engineering_desc:0 "Klein applies the Think Tank's obsessive analysis to shipyards, doctrine, and naval restoration."
+ tnkd_blind_diode_aeronautics:0 "Blind Diode Aeronautics"
+ tnkd_blind_diode_aeronautics_desc:0 "Blind Diode Jefferson directs a cloud of experimental schematics toward fighters and close-air-support craft."
+
+ tnkd_mobius_robot_manufacturer:0 "Mobius Robotics"
+ tnkd_mobius_robot_manufacturer_desc:0 "Improves combat and support robot reliability, attack, and production efficiency."
+ tnkd_klein_naval_manufacturer:0 "Klein Naval Systems"
+ tnkd_klein_naval_manufacturer_desc:0 "Improves naval range and armor while reducing ship production cost."
+ tnkd_blind_diode_aircraft_manufacturer:0 "Blind Diode Aircraft"
+ tnkd_blind_diode_aircraft_manufacturer_desc:0 "Improves fighter and close-air-support agility, speed, range, and production efficiency."

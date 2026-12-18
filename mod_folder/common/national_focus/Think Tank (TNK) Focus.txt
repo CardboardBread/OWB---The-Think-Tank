@@ -363,6 +363,15 @@ focus_tree = {
 				uses = 3
 				category = air_tech_category
 			}
+			set_technology = {
+				high_fighter_unlock_tech = 1
+				high_fighter_tech = 1
+			}
+			add_equipment_to_stockpile = {
+				type = combat_robot_equipment_1
+				amount = 100
+				producer = TNK
+			}
 		}
 	}
 
@@ -395,6 +404,15 @@ focus_tree = {
 				amount = 6
 				state = 389
 			}
+			set_technology = {
+				plasma_unlock_tech = 1
+				plasma_weaponry_1 = 1
+			}
+			add_equipment_to_stockpile = {
+				type = plasma_equipment_1
+				amount = 200
+				producer = TNK
+			}
 		}
 	}
 
@@ -420,6 +438,27 @@ focus_tree = {
 		completion_reward = {
 			set_temp_variable = { science_change = -50000 }
 			tnk_change_science = yes
+			set_technology = {
+				plasma_unlock_tech = 1
+				plasma_weaponry_1 = 1
+				plasma_weaponry_2 = 1
+				robot_sentry_bot_equipment_tech_1 = 1
+				robot_sentry_bot_equipment_tech_2 = 1
+				high_fighter_unlock_tech = 1
+				high_fighter_tech = 1
+				high_cas_tech = 1
+				spotter_plane_equipment_tech_3 = 1
+			}
+			add_equipment_to_stockpile = {
+				type = plasma_equipment_2
+				amount = 300
+				producer = TNK
+			}
+			add_equipment_to_stockpile = {
+				type = combat_robot_equipment_3
+				amount = 150
+				producer = TNK
+			}
 			country_event = nf_tnk.91
 		}
 	}
@@ -921,6 +960,9 @@ focus_tree = {
 			set_temp_variable = { science_change = 20000 }
 			tnk_change_science = yes
 			add_ideas = tnk_sink_central_intelligence
+			custom_effect_tooltip = available_business
+			show_ideas_tooltip = tnkd_sink_research_consortium
+			custom_effect_tooltip = spacer_tt
 		}
 	}
 
@@ -1300,6 +1342,9 @@ focus_tree = {
 				uses = 2
 				category = industry
 			}
+			custom_effect_tooltip = available_business
+			show_ideas_tooltip = tnkd_hexcrete_alloy_works
+			custom_effect_tooltip = spacer_tt
 			552 = {
 				damage_building = {
 					type = infrastructure
@@ -1516,6 +1561,9 @@ focus_tree = {
 		completion_reward = {
 			set_temp_variable = { science_change = 20000 }
 			tnk_change_science = yes
+			custom_effect_tooltip = available_business
+			show_ideas_tooltip = tnkd_dalas_breathalyzer_network
+			custom_effect_tooltip = spacer_tt
 			every_owned_state = {
 				limit = {
 					OR = {
@@ -4504,7 +4552,8 @@ focus_tree = {
 		}
 		relative_position_id = tnk_personality_restoration
 		completion_reward = {
-			add_research_slot = -1
+			set_temp_variable = { tnk_research_debuff_var_change = -0.10 }
+			update_tnk_research_debuff_var = yes
 			if = {
 				limit = {
 					has_idea = tnkd_quirky_science
@@ -4553,7 +4602,8 @@ focus_tree = {
 		}
 		relative_position_id = tnkd_balanced_science
 		completion_reward = {
-			add_research_slot = -1
+			set_temp_variable = { tnk_research_debuff_var_change = -0.10 }
+			update_tnk_research_debuff_var = yes
 			add_tech_bonus = {
 				ahead_reduction = 1
 				uses = 2
@@ -4716,7 +4766,8 @@ focus_tree = {
 			focus = tnkd_balanced_science
 		}
 		completion_reward = {
-			add_research_slot = -1
+			set_temp_variable = { tnk_research_debuff_var_change = -0.10 }
+			update_tnk_research_debuff_var = yes
 			add_ideas = tnkd_exotic_research
 			set_technology = { vehicles_tech_level_tribal = 1 }
 			set_technology = { vehicles_tech_level_settler = 1 }
@@ -4937,6 +4988,10 @@ focus_tree = {
 				uses = 3
 				category = air_tech_category
 			}
+			set_technology = {
+				high_fighter_unlock_tech = 1
+				spotter_plane_equipment_tech_3 = 1
+			}
 		}
 	}
 	focus = {
@@ -4963,6 +5018,15 @@ focus_tree = {
 			# `has_country_flag = archimedes_ii` and uses the moj_archimedes_ii_cooldown
 			# idea independently of tag, so setting the flag here is enough.
 			set_country_flag = archimedes_ii
+			set_technology = {
+				plasma_unlock_tech = 1
+				plasma_weaponry_1 = 1
+			}
+			add_equipment_to_stockpile = {
+				type = plasma_equipment_1
+				amount = 150
+				producer = TNK
+			}
 		}
 	}
 	focus = {
@@ -4983,6 +5047,16 @@ focus_tree = {
 			country_event = nf_tnk.26
 			remove_ideas = {
 				tnkd_charging_laser
+			}
+			set_technology = {
+				plasma_weaponry_2 = 1
+				high_fighter_tech = 1
+				high_cas_tech = 1
+			}
+			add_equipment_to_stockpile = {
+				type = plasma_equipment_2
+				amount = 200
+				producer = TNK
 			}
 		}
 	}
@@ -5008,6 +5082,27 @@ focus_tree = {
 				ahead_reduction = 8
 				category = electronics
 			}
+			set_technology = {
+				plasma_unlock_tech = 1
+				plasma_weaponry_1 = 1
+				plasma_weaponry_2 = 1
+				robot_sentry_bot_equipment_tech_1 = 1
+				robot_sentry_bot_equipment_tech_2 = 1
+				high_fighter_unlock_tech = 1
+				high_fighter_tech = 1
+				high_cas_tech = 1
+				spotter_plane_equipment_tech_3 = 1
+			}
+			add_equipment_to_stockpile = {
+				type = plasma_equipment_2
+				amount = 250
+				producer = TNK
+			}
+			add_equipment_to_stockpile = {
+				type = combat_robot_equipment_3
+				amount = 100
+				producer = TNK
+			}
 		}
 	}
 	focus = {
@@ -5024,7 +5119,8 @@ focus_tree = {
 			focus = tnkd_tech_ascendance
 		}
 		completion_reward = {
-			add_research_slot = -1
+			set_temp_variable = { tnk_research_debuff_var_change = -0.10 }
+			update_tnk_research_debuff_var = yes
 			country_event = nf_tnk.44
 		}
 	}
@@ -5038,7 +5134,8 @@ focus_tree = {
 			focus = tnkd_advanced_robots
 		}
 		completion_reward = {
-			add_research_slot = -1
+			set_temp_variable = { tnk_research_debuff_var_change = -0.10 }
+			update_tnk_research_debuff_var = yes
 			custom_effect_tooltip = tnkd_robotic_supremacy_tt
 			add_to_variable = { tnk_ingenuity_attack_buff_var = 0.1 }
 			add_to_variable = { tnk_ingenuity_defence_buff_var = 0.05 }

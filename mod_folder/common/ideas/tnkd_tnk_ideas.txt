@@ -1,5 +1,19 @@
 ideas = {
     country = {
+		tnk_old_world_blues = {
+			picture = animated_tnk_mojave_drive_in
+			allowed = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				custom_modifier_tooltip = tnk_old_world_blues_tt
+				caps_expense_modifier = -0.95
+				exodus_national_appeal = -1
+				hidden_modifier = { pacification_system_enabled = 1 }
+				exodus_occupier_appeal = -1
+			}
+		}
 		tnkd_humility = {
 			picture = generic_surrender
 			allowed = {
@@ -97,7 +111,7 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
-				weekly_manpower = -60
+				weekly_manpower = -30
 				research_speed_factor = 0.06
 				stability_factor = -0.06
 			}
@@ -108,7 +122,7 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
-				weekly_manpower = -80
+				weekly_manpower = -40
 				research_speed_factor = 0.10
 				stability_factor = -0.1
 			}
@@ -119,7 +133,7 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
-				weekly_manpower = -120
+				weekly_manpower = -60
 				research_speed_factor = 0.16
 				stability_factor = -0.16
 			}
@@ -130,7 +144,7 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
-				weekly_manpower = -140
+				weekly_manpower = -70
 				research_speed_factor = 0.24
 				stability_factor = -0.24
 			}
@@ -673,4 +687,54 @@ ideas = {
 			}
 		}
     }
+	construction_firm = {
+		designer = yes
+		tnkd_sink_research_consortium = {
+			picture = tnkd_expertise
+			allowed = {
+				original_tag = TNK
+			}
+			available = {
+				has_completed_focus = tnk_mobius_repairing_the_sink
+			}
+			cost = 100
+			research_bonus = {
+				support_medical_tech_category = 0.10
+				robotics_tech_category = 0.10
+			}
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+		tnkd_hexcrete_alloy_works = {
+			picture = tnkd_expertise
+			allowed = {
+				original_tag = TNK
+			}
+			available = {
+				has_completed_focus = tnk_klein_mojave_experiments_develop_hexcrete_alloy
+			}
+			cost = 100
+			modifier = {
+				production_speed_buildings_factor = 0.10
+				production_speed_infrastructure_factor = 0.10
+				industry_repair_factor = 0.10
+			}
+		}
+		tnkd_dalas_breathalyzer_network = {
+			picture = tnkd_inconspicuous
+			allowed = {
+				original_tag = TNK
+			}
+			available = {
+				has_completed_focus = tnk_dala_dalas_breathalyzer_hotline
+			}
+			cost = 100
+			modifier = {
+				decryption_factor = 0.10
+				encryption_factor = 0.10
+				intel_network_gain_factor = 0.10
+			}
+		}
+	}
 }

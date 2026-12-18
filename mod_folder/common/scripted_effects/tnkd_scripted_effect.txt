@@ -96,6 +96,20 @@ update_tnk_decohesion_org_var = {
 	custom_effect_tooltip = tnk_decohesion_org_var_tt
 	add_to_variable = { tnk_decohesion_org_var = tnk_decohesion_org_var_change }
 }
+update_tnk_research_debuff_var = {
+	hidden_effect = {
+		if = {
+			limit = {
+				NOT = { has_dynamic_modifier = { modifier = tnk_research_debuff_dynamic_modifier } }
+			}
+			add_dynamic_modifier = {
+				modifier = tnk_research_debuff_dynamic_modifier
+			}
+		}
+	}
+	custom_effect_tooltip = tnk_research_debuff_var_tt
+	add_to_variable = { tnk_research_debuff_var = tnk_research_debuff_var_change }
+}
 # Inserts a blank line in a tooltip, e.g. between effects in a focus completion_reward. Use as: newline = yes
 newline = {
 	custom_effect_tooltip = newline_tt

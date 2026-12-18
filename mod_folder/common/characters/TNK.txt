@@ -52,7 +52,7 @@ characters = {
 				}
 			}
 			modifier = {
-				max_planning = 0.06
+				max_planning = 0.12
 			}
 			cost = 100
 			ai_will_do = {
@@ -81,7 +81,7 @@ characters = {
 				}
 			}
 			modifier = {
-				out_of_supply_factor = -0.06
+				out_of_supply_factor = -0.12
 			}
 			cost = 100
 			ai_will_do = {
@@ -110,7 +110,7 @@ characters = {
 				}
 			}
 			modifier = {
-				recon_factor = 0.06
+				recon_factor = 0.12
 			}
 			cost = 100
 			ai_will_do = {
@@ -139,7 +139,7 @@ characters = {
 				}
 			}
 			modifier = {
-				army_morale_factor = 0.06
+				army_morale_factor = 0.12
 			}
 			cost = 100
 			ai_will_do = {
@@ -168,7 +168,7 @@ characters = {
 				}
 			}
 			modifier = {
-				land_reinforce_rate = 0.06
+				land_reinforce_rate = 0.12
 			}
 			cost = 100
 			ai_will_do = {
@@ -195,6 +195,9 @@ characters = {
 				hidden_trigger = {
 					has_idea = TNK_mobius_theorist
 				}
+			}
+			modifier = {
+				research_speed_factor = 0.10
 			}
 			traits = {
 				TNK_mobius_trait
@@ -225,10 +228,10 @@ characters = {
 				}
 			}
 			modifier = {
-				army_morale_factor = 0.02
+				army_morale_factor = 0.04
 			}
 			research_bonus = {
-				support_medical_tech_category = 0.04
+				support_medical_tech_category = 0.08
 			}
 			cost = 100
 			ai_will_do = {
@@ -256,7 +259,7 @@ characters = {
 				}
 			}
 			modifier = {
-				attrition = -0.02
+				attrition = -0.04
 			}
 			traits = {
 				TNK_sink_biological_research_station_trait
@@ -287,9 +290,9 @@ characters = {
 				}
 			}
 			modifier = {
-				army_org_factor = 0.01
-				army_attack_factor = 0.01
-				army_defence_factor = 0.01
+				army_org_factor = 0.02
+				army_attack_factor = 0.02
+				army_defence_factor = 0.02
 			}
 			traits = {
 				TNK_sink_biological_research_station_trait
@@ -321,8 +324,8 @@ characters = {
 			}
 			modifier = {
 				research_speed_factor = -0.02
-				conversion_cost_civ_to_mil_factor = -0.04
-				stability_factor = 0.02
+				conversion_cost_civ_to_mil_factor = -0.08
+				stability_factor = 0.04
 			}
 			traits = {
 				TNK_sink_toaster_trait
@@ -353,8 +356,8 @@ characters = {
 				}
 			}
 			modifier = {
-				army_leader_start_logistics_level = 2
-				recon_factor = 0.04
+				army_leader_start_logistics_level = 4
+				recon_factor = 0.08
 			}
 			cost = 100
 			ai_will_do = {
@@ -382,8 +385,8 @@ characters = {
 				}
 			}
 			modifier = {
-				army_leader_start_planning_level = 2
-				recon_factor = 0.04
+				army_leader_start_planning_level = 4
+				recon_factor = 0.08
 			}
 			cost = 100
 			ai_will_do = {
@@ -411,9 +414,9 @@ characters = {
 				}
 			}
 			modifier = {
-				attrition = -0.02
-				supply_consumption_factor = -0.02
-				out_of_supply_factor = -0.02
+				attrition = -0.04
+				supply_consumption_factor = -0.04
+				out_of_supply_factor = -0.04
 			}
 			cost = 100
 			ai_will_do = {

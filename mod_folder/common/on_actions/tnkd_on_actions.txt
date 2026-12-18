@@ -8,6 +8,9 @@ on_actions = {
 	# on TNK during the countdown), removed once both missions are over.
 	on_daily_TNK = {
 		effect = {
+			# Re-enable OWB's caps system for saves that retained the old
+			# caps_exempt flag before it was removed from TNK's country history.
+			remove_country_flag = caps_exempt
 			if = {
 				limit = {
 					NOT = { country_exists = MOJ }
